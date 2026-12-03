@@ -23,7 +23,7 @@ VENUES = [
 BASE_URL_TEMPLATE = (
     "https://activesg.gov.sg/facility-bookings/activities/{activity_id}"
     "/venues/{venue_id}/timeslots"
-    "?activityId={activity_id}&venueId={venue_id}"
+    "?entry=venue_list&activityId={activity_id}&venueId={venue_id}"
 )
 
 
